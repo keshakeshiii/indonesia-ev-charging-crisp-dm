@@ -16,7 +16,7 @@
 | :--- | :--- | :--- | :---: |
 | **A · Koordinator / pemilik repo** | `@keshakeshiii` | *Business Understanding*, manajemen papan GitHub Projects, validasi lintas provinsi, *Run All* Colab, & pengumpulan URL final | **B** |
 | **B · Data dan metodologi** | `@shabrinanadhifah` | Integrasi file Excel Google Drive, audit kualitas 10.000 data, *Data Preparation* (`city_tier` & *feature engineering*), pemodelan (*Bayesian Ridge, GBM, CatBoost*), ekspor `.csv`/`.json` ke Drive, & analisis sensitivitas Monte Carlo | **C** |
-| **C · Dashboard dan QA** | *(Anggota 3)* | Simulasi *Dynamic TCO* 36 bulan & BEP, desain antarmuka UI di **Google Stitch**, integrasi data & publikasi aplikasi di **Google AI Studio**, rekonsiliasi KPI, & uji filter | **A** |
+| **C · Dashboard dan QA** | `@riangermita-h` | Simulasi *Dynamic TCO* 36 bulan & BEP, desain antarmuka UI di **Google Stitch**, integrasi data & publikasi aplikasi di **Google AI Studio**, rekonsiliasi KPI, & uji filter | **A** |
 
 ---
 
