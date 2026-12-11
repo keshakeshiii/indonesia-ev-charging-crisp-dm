@@ -1,6 +1,6 @@
 # Rencana tim dan timeline
 
-[Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
+[Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
 
 Untuk menjalankan seluruh sel, unggah workbook lokal bernama asli saat Colab meminta file.
 
