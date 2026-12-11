@@ -1,16 +1,22 @@
-# Rencana tim dan timeline
+# ⚡ Peramalan Permintaan Energi dan Arbitrase Penghematan Biaya Operasional Menggunakan *CatBoost Regressor* dan *Gradient Boosting Machine* untuk Optimasi *Total Cost of Ownership* (TCO) Armada Sepeda Motor Listrik di Indonesia
 
 [Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
 
-Untuk menjalankan seluruh sel, unggah workbook lokal bernama asli saat Colab meminta file.
+**Sumber Data Primer:** Dataset publik Kaggle [**Indonesia EV Motor Listrik & SPKLU 2026**](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) (*10k EV 2-Wheeler Sessions & SPKLU Battery Swap Telemetry Indonesia 2026* — 10.000 baris, 38 provinsi) yang dimuat otomatis di Google Colab melalui pustaka `kagglehub`.
 
-**Jadwal usulan.** 14–23 Desember 2026, WIB. Sesuaikan jika dosen memberi tanggal pengumpulan resmi. Bukti kerja dicatat di issue, commit, dan PR masing-masing.
+**Jadwal Pengerjaan Tim:** **12 – 15 Desember 2026 (WIB)**. Seluruh progres dicatat pada kartu *Issue* (`EV-01` s.d. `EV-08`) di papan [GitHub Project](https://github.com/users/keshakeshiii/projects/1).
 
-| Peran | Tanggung jawab | Reviewer |
-|---|---|---|
-| A · Koordinator / pemilik repo | Tujuan, validasi lintas provinsi, rekomendasi pilot, dan pengumpulan Colab | B |
-| B · Data dan metodologi | Kamus data, provenance, aturan kualitas, rekonsiliasi, dan tinjauan analisis | C |
-| C · Dashboard dan QA | Dashboard, filter, rekonsiliasi KPI, uji browser, dan demo | A |
+---
+
+### 👥 Pembagian Peran & Peer Review
+
+| Peran | Anggota | Tanggung Jawab Utama | Reviewer |
+| :--- | :--- | :--- | :---: |
+| **A · Koordinator / pemilik repo** | `@keshakeshiii` | *Business Understanding*, manajemen papan GitHub Projects, validasi lintas provinsi, *Run All* Colab, & pengumpulan URL final | **B** |
+| **B · Data dan metodologi** | `@shabrinanadhifah` | Integrasi dataset Kaggle (`kagglehub`), audit kualitas 10.000 data, *Data Preparation* (`city_tier` & *feature engineering*), pemodelan (*Bayesian Ridge, GBM, CatBoost*), & analisis sensitivitas TCO | **C** |
+| **C · Dashboard dan QA** | *(Anggota 3)* | Simulasi *Dynamic TCO* 36 bulan & BEP, desain UI Google Stitch, pengembangan Dashboard Interaktif (AI Studio / Data Studio), rekonsiliasi KPI, & uji filter | **A** |
+
+---
 
 | ID | Pekerjaan | PIC | Mulai | Target | Dependensi | Kriteria selesai |
 |---|---|---|---|---|---|---|
