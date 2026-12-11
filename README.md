@@ -2,7 +2,7 @@
 
 [Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
 
-**Sumber Data Primer:** Dataset publik Kaggle [**Indonesia EV Motor Listrik & SPKLU 2026**](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) (*10k EV 2-Wheeler Sessions & SPKLU Battery Swap Telemetry Indonesia 2026* — 10.000 baris, 38 provinsi) yang dimuat otomatis di Google Colab melalui pustaka `kagglehub`.
+**Sumber Data Primer:** Dataset publik Kaggle [**Indonesia EV Motor Listrik & SPKLU 2026**](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) (*10k EV 2-Wheeler Sessions & SPKLU Battery Swap Telemetry Indonesia 2026* - 10.000 baris, 38 provinsi).
 
 **Jadwal Pengerjaan Tim:** **12 – 15 Desember 2026 (WIB)**. Seluruh progres dicatat pada kartu *Issue* (`EV-01` s.d. `EV-08`) di papan [GitHub Project](https://github.com/users/keshakeshiii/projects/1).
 
@@ -18,39 +18,38 @@
 
 ---
 
-| ID | Pekerjaan | PIC | Mulai | Target | Dependensi | Kriteria selesai |
-|---|---|---|---|---|---|---|
-| [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1) | Tujuan, ruang lingkup, dan sintesis sumber primer | A | 14 Des | 15 Des | — | Pertanyaan keputusan, sumber, batas inferensi, dan ambang model terdokumentasi |
-| [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Audit provenance, skema, dan kualitas Excel | B | 14 Des | 16 Des | — | Kamus semua kolom, hash, nilai kosong dan validitas ID dilaporkan |
-| [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | Persiapan data dan EDA per kanal | B | 16 Des | 17 Des | [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Baris masuk dan keluar cocok; biaya, energi, dan durasi dapat direkonsiliasi |
-| [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | Baseline dan evaluasi lintas provinsi | A | 17 Des | 19 Des | [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1), [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | Tidak ada provinsi bocor antarlipatan; galat model dibandingkan per kanal |
-| [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Dashboard dan peringkat pilot | C | 17 Des | 20 Des | [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | Filter, drill-down, bobot, ambang, dan CSV berfungsi |
-| [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6) | QA data dan uji skenario | C | 20 Des | 21 Des | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4), [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | KPI cocok dengan notebook; kondisi kosong, reset, dan ponsel lolos |
-| [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Rekomendasi pilot dan peer review | B | 20 Des | 22 Des | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4), [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Risiko, sensitivitas, dan metrik verifikasi dibahas dalam review |
-| [EV-08](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/8) | Run all di Colab, demo dan pengumpulan | A | 22 Des | 23 Des | [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6), [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Akses Colab diperiksa dari akun tim dan satu perwakilan mengumpulkan URL |
+### 📋 Rencana Kerja & Jadwal (12 – 15 Desember 2026)
 
-**Alur issue dan review.** Gunakan Backlog → In Progress → Review → Done. Cantumkan issue dalam PR, sertakan bukti pemenuhan kriteria, dan minta satu review silang. Pindahkan ke Done setelah hasil diperiksa. B dan C ditetapkan sebagai peran sampai akun GitHub masing-masing diundang.
+| ID | Pekerjaan | PIC | Mulai | Target | Dependensi | Kriteria Selesai (*Definition of Done*) |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1) | Tujuan proyek, ruang lingkup CRISP-DM, & kriteria keberhasilan | A | 12 Des | 12 Des | — | Latar belakang 38 provinsi, tujuan bisnis, target $R^2 > 0,98$, & ambang BEP terdokumentasi di Colab |
+| [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Integrasi API Kaggle (`kagglehub`) & audit kualitas 10.000 baris telemetri EV | B | 12 Des | 12 Des | — | Dataset dari [Kaggle](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) terunduh otomatis di Colab, terverifikasi 0 *missing values* & 0 duplikat ID |
+| [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | *Data Preparation* (`city_tier` nasional, *feature engineering*) & EDA | B | 13 Des | 13 Des | [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Kategori bersih, fitur `soc_delta_pct`, biaya degradasi baterai, *opportunity cost* waktu tunggu, & grafik EDA selesai |
+| [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | Pelatihan & evaluasi model (*Bayesian Ridge, GBM, CatBoost* + *5-Fold CV*) | A & B | 13 Des | 13 Des | [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1), [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | Perbandingan RMSE, MAE, & $R^2$ untuk `energy_consumed_kwh` & `cost_savings_vs_pertalite_idr` + grafik *Feature Importance* |
+| [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Simulasi *Dynamic TCO* 36 bulan, BEP, ekspor GDrive, & pembangunan Dashboard | C | 14 Des | 14 Des | [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3), [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | Output `.csv`/`.json` tersimpan di Google Drive; UI Stitch & Dashboard interaktif terhubung dengan filter provinsi/tier/segmen |
+| [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6) | QA data dashboard, rekonsiliasi KPI, & uji skenario filter | C | 14 Des | 15 Des | [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Angka KPI dashboard cocok 100% dengan hasil *notebook* Colab; tombol *reset* & filter berfungsi normal |
+| [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Simulasi sensitivitas Monte Carlo (Pertalite +10%–25%), rekomendasi, & *peer review* | B | 15 Des | 15 Des | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4), [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Matriks rekomendasi manajerial tersusun & hasil analisis telah diperiksa silang antar-anggota |
+| [EV-08](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/8) | *Run All* di Google Colab, lampiran *screenshot* bukti, & pengumpulan URL | A | 15 Des | 15 Des | [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6), [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Seluruh sel berjalan otomatis tanpa *error*, *screenshot* GitHub & Dashboard terpasang, akses publik aktif, & 1 URL dikumpulkan |
 
-**Ritme tim.** Awali dengan pemeriksaan data dan ruang lingkup pada 14 Desember, periksa integrasi pada 20 Desember, lalu lakukan demo dan pemeriksaan akses pada 23 Desember.
+**Alur Issue dan Review:** Gunakan kolom **Todo → In progress → Done** di papan GitHub Project. Setelah menyelesaikan tugas, minta *reviewer* (sesuai tabel peran) memeriksa hasil sebelum kartu dipindahkan ke **Done**.
 
 ```mermaid
 gantt
-    title Timeline tim · Desember 2026
+    title Timeline Tim CRISP-DM · 12–15 Desember 2026
     dateFormat YYYY-MM-DD
     axisFormat %d %b
-    section A · Koordinasi dan model
-    Tujuan proyek       :a1, 2026-12-14, 2d
-    Model dan evaluasi  :a2, 2026-12-17, 3d
-    Demo dan Colab      :a3, 2026-12-22, 2d
-    section B · Data dan kajian
-    Audit Excel         :b1, 2026-12-14, 3d
-    Persiapan dan EDA   :b2, 2026-12-16, 2d
-    Kajian keputusan    :b3, 2026-12-20, 3d
-    section C · Dashboard dan QA
-    Dashboard           :c1, 2026-12-17, 4d
-    Uji skenario        :c2, 2026-12-20, 2d
+    section A · Koordinator & Model
+    Tujuan & Ruang Lingkup (EV-01)         :a1, 2026-12-12, 1d
+    Evaluasi Model (EV-04)                 :a2, 2026-12-13, 1d
+    Run All Colab & Pengumpulan (EV-08)    :a3, 2026-12-15, 1d
+    section B · Data & Metodologi
+    Integrasi Kaggle & Audit (EV-02)       :b1, 2026-12-12, 1d
+    Data Prep, Feature Eng & EDA (EV-03)   :b2, 2026-12-13, 1d
+    Sensitivitas TCO & Peer Review (EV-07) :b3, 2026-12-15, 1d
+    section C · Dashboard & QA
+    TCO & Build Dashboard (EV-05)          :c1, 2026-12-14, 1d
+    QA Filter & Rekonsiliasi KPI (EV-06)   :c2, 2026-12-14, 2d
     section Pemeriksaan
-    Data siap           :milestone, 2026-12-17, 0d
-    Integrasi           :milestone, 2026-12-20, 0d
-    Target pengumpulan  :milestone, 2026-12-23, 0d
-```
+    Data & Model Siap      :milestone, 2026-12-13, 0d
+    Dashboard Selesai      :milestone, 2026-12-14, 0d
+    Pengumpulan Final      :milestone, 2026-12-15, 0d
