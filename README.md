@@ -1,5 +1,9 @@
 # Rencana tim dan timeline
 
+[Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
+
+Untuk menjalankan seluruh sel, unggah workbook lokal bernama asli saat Colab meminta file.
+
 **Jadwal usulan.** 14–23 Desember 2026, WIB. Sesuaikan jika dosen memberi tanggal pengumpulan resmi. Bukti kerja dicatat di issue, commit, dan PR masing-masing.
 
 | Peran | Tanggung jawab | Reviewer |
