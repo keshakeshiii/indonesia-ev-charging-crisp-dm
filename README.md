@@ -13,8 +13,8 @@
 | Peran | Anggota | Tanggung Jawab Utama | Reviewer |
 | :--- | :--- | :--- | :---: |
 | **A · Koordinator / pemilik repo** | `@keshakeshiii` | *Business Understanding*, manajemen papan GitHub Projects, validasi lintas provinsi, *Run All* Colab, & pengumpulan URL final | **B** |
-| **B · Data dan metodologi** | `@shabrinanadhifah` | Integrasi dataset Kaggle (`kagglehub`), audit kualitas 10.000 data, *Data Preparation* (`city_tier` & *feature engineering*), pemodelan (*Bayesian Ridge, GBM, CatBoost*), & analisis sensitivitas TCO | **C** |
-| **C · Dashboard dan QA** | *(Anggota 3)* | Simulasi *Dynamic TCO* 36 bulan & BEP, desain UI Google Stitch, pengembangan Dashboard Interaktif (AI Studio / Data Studio), rekonsiliasi KPI, & uji filter | **A** |
+| **B · Data dan metodologi** | `@shabrinanadhifah` | Integrasi file Excel Google Drive, audit kualitas 10.000 data, *Data Preparation* (`city_tier` & *feature engineering*), pemodelan (*Bayesian Ridge, GBM, CatBoost*), ekspor `.csv`/`.json` ke Drive, & analisis sensitivitas Monte Carlo | **C** |
+| **C · Dashboard dan QA** | *(Anggota 3)* | Simulasi *Dynamic TCO* 36 bulan & BEP, desain antarmuka UI di **Google Stitch**, integrasi data & publikasi aplikasi di **Google AI Studio**, rekonsiliasi KPI, & uji filter | **A** |
 
 ---
 
@@ -23,13 +23,13 @@
 | ID | Pekerjaan | PIC | Mulai | Target | Dependensi | Kriteria Selesai (*Definition of Done*) |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
 | [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1) | Tujuan proyek, ruang lingkup CRISP-DM, & kriteria keberhasilan | A | 12 Des | 12 Des | — | Latar belakang 38 provinsi, tujuan bisnis, target $R^2 > 0,98$, & ambang BEP terdokumentasi di Colab |
-| [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Integrasi API Kaggle (`kagglehub`) & audit kualitas 10.000 baris telemetri EV | B | 12 Des | 12 Des | — | Dataset dari [Kaggle](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) terunduh otomatis di Colab, terverifikasi 0 *missing values* & 0 duplikat ID |
+| [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Koneksi Google Drive & audit kualitas file Excel `Data Kaggle Semua Provinsi.xlsx` | B | 12 Des | 12 Des | — | File Excel terbaca di Colab (`pd.read_excel`), terverifikasi 10.000 baris, 0 *missing values*, & 0 duplikat ID |
 | [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | *Data Preparation* (`city_tier` nasional, *feature engineering*) & EDA | B | 13 Des | 13 Des | [EV-02](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/2) | Kategori bersih, fitur `soc_delta_pct`, biaya degradasi baterai, *opportunity cost* waktu tunggu, & grafik EDA selesai |
 | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | Pelatihan & evaluasi model (*Bayesian Ridge, GBM, CatBoost* + *5-Fold CV*) | A & B | 13 Des | 13 Des | [EV-01](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/1), [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3) | Perbandingan RMSE, MAE, & $R^2$ untuk `energy_consumed_kwh` & `cost_savings_vs_pertalite_idr` + grafik *Feature Importance* |
-| [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Simulasi *Dynamic TCO* 36 bulan, BEP, ekspor GDrive, & pembangunan Dashboard | C | 14 Des | 14 Des | [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3), [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | Output `.csv`/`.json` tersimpan di Google Drive; UI Stitch & Dashboard interaktif terhubung dengan filter provinsi/tier/segmen |
-| [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6) | QA data dashboard, rekonsiliasi KPI, & uji skenario filter | C | 14 Des | 15 Des | [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Angka KPI dashboard cocok 100% dengan hasil *notebook* Colab; tombol *reset* & filter berfungsi normal |
-| [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Simulasi sensitivitas Monte Carlo (Pertalite +10%–25%), rekomendasi, & *peer review* | B | 15 Des | 15 Des | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4), [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Matriks rekomendasi manajerial tersusun & hasil analisis telah diperiksa silang antar-anggota |
-| [EV-08](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/8) | *Run All* di Google Colab, lampiran *screenshot* bukti, & pengumpulan URL | A | 15 Des | 15 Des | [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6), [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Seluruh sel berjalan otomatis tanpa *error*, *screenshot* GitHub & Dashboard terpasang, akses publik aktif, & 1 URL dikumpulkan |
+| [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Simulasi *Dynamic TCO* 36 bulan, ekspor Drive, desain UI **Google Stitch**, & build **Google AI Studio** | B & C | 14 Des | 14 Des | [EV-03](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/3), [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4) | File `FP_EV_Indonesia_Dashboard.csv` & `Summary.json` tersimpan di Drive; UI Stitch selesai & aplikasi Google AI Studio terpublikasi |
+| [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6) | QA data dashboard AI Studio, rekonsiliasi KPI, & uji skenario filter | C | 14 Des | 15 Des | [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Angka KPI dashboard Google AI Studio cocok 100% dengan *notebook* Colab; seluruh filter & upload CSV berfungsi normal |
+| [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Simulasi sensitivitas Monte Carlo (Pertalite +10%–25%), rekomendasi, & *peer review* | B | 15 Des | 15 Des | [EV-04](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/4), [EV-05](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/5) | Matriks rekomendasi manajerial tersusun & seluruh perhitungan telah diperiksa silang antar-anggota |
+| [EV-08](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/8) | *Run All* di Google Colab, lampiran *screenshot* Stitch/AI Studio/GitHub, & pengumpulan URL | A | 15 Des | 15 Des | [EV-06](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/6), [EV-07](https://github.com/keshakeshiii/indonesia-ev-charging-crisp-dm/issues/7) | Seluruh sel berjalan tanpa *error*, tautan & *screenshot* Dashboard Google AI Studio terpasang, & 1 URL dikumpulkan |
 
 **Alur Issue dan Review:** Gunakan kolom **Todo → In progress → Done** di papan GitHub Project. Setelah menyelesaikan tugas, minta *reviewer* (sesuai tabel peran) memeriksa hasil sebelum kartu dipindahkan ke **Done**.
 
@@ -39,17 +39,17 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %d %b
     section A · Koordinator & Model
-    Tujuan & Ruang Lingkup (EV-01)         :a1, 2026-12-12, 1d
-    Evaluasi Model (EV-04)                 :a2, 2026-12-13, 1d
-    Run All Colab & Pengumpulan (EV-08)    :a3, 2026-12-15, 1d
+    Tujuan & Ruang Lingkup (EV-01)              :a1, 2026-12-12, 1d
+    Evaluasi Model (EV-04)                      :a2, 2026-12-13, 1d
+    Run All Colab & Pengumpulan (EV-08)         :a3, 2026-12-15, 1d
     section B · Data & Metodologi
-    Integrasi Kaggle & Audit (EV-02)       :b1, 2026-12-12, 1d
-    Data Prep, Feature Eng & EDA (EV-03)   :b2, 2026-12-13, 1d
-    Sensitivitas TCO & Peer Review (EV-07) :b3, 2026-12-15, 1d
-    section C · Dashboard & QA
-    TCO & Build Dashboard (EV-05)          :c1, 2026-12-14, 1d
-    QA Filter & Rekonsiliasi KPI (EV-06)   :c2, 2026-12-14, 2d
+    Koneksi Excel Drive & Audit (EV-02)         :b1, 2026-12-12, 1d
+    Data Prep, Feature Eng & EDA (EV-03)        :b2, 2026-12-13, 1d
+    Sensitivitas Monte Carlo & Review (EV-07)   :b3, 2026-12-15, 1d
+    section C · Dashboard (Stitch & AI Studio)
+    TCO, UI Stitch & App AI Studio (EV-05)      :c1, 2026-12-14, 1d
+    QA Filter & Rekonsiliasi KPI (EV-06)        :c2, 2026-12-14, 2d
     section Pemeriksaan
-    Data & Model Siap      :milestone, 2026-12-13, 0d
-    Dashboard Selesai      :milestone, 2026-12-14, 0d
-    Pengumpulan Final      :milestone, 2026-12-15, 0d
+    Data & Model Siap           :milestone, 2026-12-13, 0d
+    Dashboard AI Studio Selesai :milestone, 2026-12-14, 0d
+    Pengumpulan Final           :milestone, 2026-12-15, 0d
