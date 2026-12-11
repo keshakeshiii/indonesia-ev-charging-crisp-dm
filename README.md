@@ -1,0 +1,24 @@
+# Rencana tim dan timeline
+
+**Jadwal usulan.** 14–23 Desember 2026, WIB. Sesuaikan jika dosen memberi tanggal pengumpulan resmi. Bukti kerja dicatat di issue, commit, dan PR masing-masing.
+
+| Peran | Tanggung jawab | Reviewer |
+|---|---|---|
+| A · Koordinator / pemilik repo | Tujuan, validasi lintas provinsi, rekomendasi pilot, dan pengumpulan Colab | B |
+| B · Data dan metodologi | Kamus data, provenance, aturan kualitas, rekonsiliasi, dan tinjauan analisis | C |
+| C · Dashboard dan QA | Dashboard, filter, rekonsiliasi KPI, uji browser, dan demo | A |
+
+| ID | Pekerjaan | PIC | Mulai | Target | Dependensi | Kriteria selesai |
+|---|---|---|---|---|---|---|
+| [EV-01](#1) | Tujuan, ruang lingkup, dan sintesis sumber primer | A | 14 Des | 15 Des | — | Pertanyaan keputusan, sumber, batas inferensi, dan ambang model terdokumentasi |
+| [EV-02](#2) | Audit provenance, skema, dan kualitas Excel | B | 14 Des | 16 Des | — | Kamus semua kolom, hash, nilai kosong dan validitas ID dilaporkan |
+| [EV-03](#3) | Persiapan data dan EDA per kanal | B | 16 Des | 17 Des | [EV-02](#2) | Baris masuk dan keluar cocok; biaya, energi, dan durasi dapat direkonsiliasi |
+| [EV-04](#4) | Baseline dan evaluasi lintas provinsi | A | 17 Des | 19 Des | [EV-01](#1), [EV-03](#3) | Tidak ada provinsi bocor antarlipatan; galat model dibandingkan per kanal |
+| [EV-05](#5) | Dashboard dan peringkat pilot | C | 17 Des | 20 Des | [EV-03](#3) | Filter, drill-down, bobot, ambang, dan CSV berfungsi |
+| [EV-06](#6) | QA data dan uji skenario | C | 20 Des | 21 Des | [EV-04](#4), [EV-05](#5) | KPI cocok dengan notebook; kondisi kosong, reset, dan ponsel lolos |
+| [EV-07](#7) | Rekomendasi pilot dan peer review | B | 20 Des | 22 Des | [EV-04](#4), [EV-05](#5) | Risiko, sensitivitas, dan metrik verifikasi dibahas dalam review |
+| [EV-08](#8) | Run all di Colab, demo dan pengumpulan | A | 22 Des | 23 Des | [EV-06](#6), [EV-07](#7) | Akses Colab diperiksa dari akun tim dan satu perwakilan mengumpulkan URL |
+
+**Alur issue dan review.** Gunakan Backlog → In Progress → Review → Done. Cantumkan issue dalam PR, sertakan bukti pemenuhan kriteria, dan minta satu review silang. Pindahkan ke Done setelah hasil diperiksa. B dan C ditetapkan sebagai peran sampai akun GitHub masing-masing diundang.
+
+**Ritme tim.** Awali dengan pemeriksaan data dan ruang lingkup pada 14 Desember, periksa integrasi pada 20 Desember, lalu lakukan demo dan pemeriksaan akses pada 23 Desember.
