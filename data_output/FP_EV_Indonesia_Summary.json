@@ -1,0 +1,587 @@
+{
+  "metadata": {
+    "project_title": "Peramalan Permintaan Energi dan Arbitrase Penghematan Biaya Operasional Armada EV Indonesia",
+    "source_dataset": "indonesia_ev_motor_listrik_spklu.xlsx (Data EV Motor Listrik)",
+    "total_records": 10000,
+    "total_provinces": 38
+  },
+  "national_kpi": {
+    "total_sessions": 10000,
+    "total_provinces": 38,
+    "avg_pred_energy_kwh": 2.08,
+    "avg_pred_savings_idr_day": 14261.0,
+    "avg_bep_months": 17.1,
+    "avg_tco_score": 56.8,
+    "total_co2_avoided_kg": 33083.7
+  },
+  "model_evaluation": {
+    "energy_forecasting": [
+      {
+        "Algoritma": "Bayesian Ridge Regression",
+        "RMSE (kWh)": 0.1072,
+        "MAE (kWh)": 0.09,
+        "MAPE (%)": 5.13,
+        "R2 Test (20%)": 0.9856,
+        "R2 5-Fold CV": 0.9857
+      },
+      {
+        "Algoritma": "Gradient Boosting Machine (GBM)",
+        "RMSE (kWh)": 0.0045,
+        "MAE (kWh)": 0.0027,
+        "MAPE (%)": 0.11,
+        "R2 Test (20%)": 1.0,
+        "R2 5-Fold CV": 1.0
+      },
+      {
+        "Algoritma": "CatBoost Regressor",
+        "RMSE (kWh)": 0.0064,
+        "MAE (kWh)": 0.0048,
+        "MAPE (%)": 0.24,
+        "R2 Test (20%)": 0.9999,
+        "R2 5-Fold CV": 0.9999
+      }
+    ],
+    "cost_savings_forecasting": [
+      {
+        "Algoritma": "Bayesian Ridge Regression",
+        "RMSE (Rp/hari)": 482.89,
+        "MAE (Rp/hari)": 349.52,
+        "MAPE (%)": 4.08,
+        "R2 Test (20%)": 0.9959,
+        "R2 5-Fold CV": 0.9961
+      },
+      {
+        "Algoritma": "Gradient Boosting Machine (GBM)",
+        "RMSE (Rp/hari)": 134.15,
+        "MAE (Rp/hari)": 93.54,
+        "MAPE (%)": 0.74,
+        "R2 Test (20%)": 0.9997,
+        "R2 5-Fold CV": 0.9997
+      },
+      {
+        "Algoritma": "CatBoost Regressor",
+        "RMSE (Rp/hari)": 100.9,
+        "MAE (Rp/hari)": 73.52,
+        "MAPE (%)": 0.66,
+        "R2 Test (20%)": 0.9998,
+        "R2 5-Fold CV": 0.9998
+      }
+    ]
+  },
+  "summary_by_segment": [
+    {
+      "user_segment": "Driver Ojek Online Komersial",
+      "Jumlah_Sesi": 4252,
+      "Jarak_Harian_km": 124.8,
+      "Selisih_CapEx_Rp": 4891639.2,
+      "Pred_Energi_kWh": 1.9,
+      "Pred_Hemat_BBM_Hari_Rp": 21177.4,
+      "Biaya_Degradasi_Hari_Rp": 593.5,
+      "Opp_Cost_Tunggu_Hari_Rp": 3285.6,
+      "Net_Hemat_Bulan_Rp": 499757.7,
+      "Net_TCO_3Thn_Rp": 13099638.1,
+      "Skor_TCO": 73.8,
+      "BEP_Bulan": 9.8
+    },
+    {
+      "user_segment": "Kurir Logistik Last-Mile",
+      "Jumlah_Sesi": 1580,
+      "Jarak_Harian_km": 94.7,
+      "Selisih_CapEx_Rp": 4969303.8,
+      "Pred_Energi_kWh": 1.9,
+      "Pred_Hemat_BBM_Hari_Rp": 16338.3,
+      "Biaya_Degradasi_Hari_Rp": 522.4,
+      "Opp_Cost_Tunggu_Hari_Rp": 3489.7,
+      "Net_Hemat_Bulan_Rp": 370482.6,
+      "Net_TCO_3Thn_Rp": 8368070.9,
+      "Skor_TCO": 65.3,
+      "BEP_Bulan": 13.4
+    },
+    {
+      "user_segment": "Pelajar / Mahasiswa",
+      "Jumlah_Sesi": 993,
+      "Jarak_Harian_km": 24.6,
+      "Selisih_CapEx_Rp": 5793353.5,
+      "Pred_Energi_kWh": 2.1,
+      "Pred_Hemat_BBM_Hari_Rp": 4664.1,
+      "Biaya_Degradasi_Hari_Rp": 424.3,
+      "Opp_Cost_Tunggu_Hari_Rp": 0.0,
+      "Net_Hemat_Bulan_Rp": 160234.8,
+      "Net_TCO_3Thn_Rp": -24900.1,
+      "Skor_TCO": 35.9,
+      "BEP_Bulan": 36.2
+    },
+    {
+      "user_segment": "Komuter Harian Pekerja",
+      "Jumlah_Sesi": 3175,
+      "Jarak_Harian_km": 37.9,
+      "Selisih_CapEx_Rp": 8401448.8,
+      "Pred_Energi_kWh": 2.4,
+      "Pred_Hemat_BBM_Hari_Rp": 6965.1,
+      "Biaya_Degradasi_Hari_Rp": 439.2,
+      "Opp_Cost_Tunggu_Hari_Rp": 0.0,
+      "Net_Hemat_Bulan_Rp": 219671.0,
+      "Net_TCO_3Thn_Rp": -493293.8,
+      "Skor_TCO": 36.4,
+      "BEP_Bulan": 38.2
+    }
+  ],
+  "summary_by_city_tier": [
+    {
+      "city_tier_clean": "Tier 1 - Kota Metropolitan Utama",
+      "Jumlah_Sesi": 3818,
+      "Selisih_CapEx_Rp": 6082359.9,
+      "Pred_Energi_kWh": 2.1,
+      "Pred_Hemat_BBM_Hari_Rp": 14368.4,
+      "Net_Hemat_Bulan_Rp": 357011.9,
+      "Net_TCO_3Thn_Rp": 6770069.8,
+      "Skor_TCO": 56.5,
+      "BEP_Bulan": 17.0
+    },
+    {
+      "city_tier_clean": "Tier 2 - Kota Besar / Aglomerasi",
+      "Jumlah_Sesi": 2417,
+      "Selisih_CapEx_Rp": 6117128.7,
+      "Pred_Energi_kWh": 2.1,
+      "Pred_Hemat_BBM_Hari_Rp": 14318.4,
+      "Net_Hemat_Bulan_Rp": 356382.5,
+      "Net_TCO_3Thn_Rp": 6712640.0,
+      "Skor_TCO": 56.9,
+      "BEP_Bulan": 17.2
+    },
+    {
+      "city_tier_clean": "Tier 3 - Kota Sedang",
+      "Jumlah_Sesi": 2628,
+      "Selisih_CapEx_Rp": 6092446.7,
+      "Pred_Energi_kWh": 2.0,
+      "Pred_Hemat_BBM_Hari_Rp": 14188.8,
+      "Net_Hemat_Bulan_Rp": 354115.0,
+      "Net_TCO_3Thn_Rp": 6655693.1,
+      "Skor_TCO": 56.8,
+      "BEP_Bulan": 17.2
+    },
+    {
+      "city_tier_clean": "Tier 4 - Wilayah Berkembang",
+      "Jumlah_Sesi": 1137,
+      "Selisih_CapEx_Rp": 6209015.0,
+      "Pred_Energi_kWh": 2.1,
+      "Pred_Hemat_BBM_Hari_Rp": 13942.0,
+      "Net_Hemat_Bulan_Rp": 362215.2,
+      "Net_TCO_3Thn_Rp": 6830730.7,
+      "Skor_TCO": 57.9,
+      "BEP_Bulan": 17.1
+    }
+  ],
+  "summary_by_province": [
+    {
+      "province": "Aceh",
+      "total_sessions": 57,
+      "avg_pred_energy_kwh": 1.99,
+      "avg_pred_savings_idr_day": 14838.63,
+      "avg_bep_months": 23.79,
+      "avg_net_tco_3yr_idr": 7428876.21,
+      "avg_tco_score": 59.44,
+      "total_co2_avoided_kg": 194.6
+    },
+    {
+      "province": "Bali",
+      "total_sessions": 349,
+      "avg_pred_energy_kwh": 2.07,
+      "avg_pred_savings_idr_day": 14385.09,
+      "avg_bep_months": 27.06,
+      "avg_net_tco_3yr_idr": 7177401.17,
+      "avg_tco_score": 58.62,
+      "total_co2_avoided_kg": 1163.42
+    },
+    {
+      "province": "Bangka Belitung",
+      "total_sessions": 62,
+      "avg_pred_energy_kwh": 2.07,
+      "avg_pred_savings_idr_day": 14902.48,
+      "avg_bep_months": 27.04,
+      "avg_net_tco_3yr_idr": 7061392.65,
+      "avg_tco_score": 58.33,
+      "total_co2_avoided_kg": 217.61
+    },
+    {
+      "province": "Banten",
+      "total_sessions": 1054,
+      "avg_pred_energy_kwh": 2.05,
+      "avg_pred_savings_idr_day": 14160.96,
+      "avg_bep_months": 31.38,
+      "avg_net_tco_3yr_idr": 6676926.98,
+      "avg_tco_score": 56.58,
+      "total_co2_avoided_kg": 3472.29
+    },
+    {
+      "province": "Bengkulu",
+      "total_sessions": 64,
+      "avg_pred_energy_kwh": 2.19,
+      "avg_pred_savings_idr_day": 12170.92,
+      "avg_bep_months": 48.05,
+      "avg_net_tco_3yr_idr": 5140778.12,
+      "avg_tco_score": 52.68,
+      "total_co2_avoided_kg": 179.88
+    },
+    {
+      "province": "DI Yogyakarta",
+      "total_sessions": 364,
+      "avg_pred_energy_kwh": 2.06,
+      "avg_pred_savings_idr_day": 14784.13,
+      "avg_bep_months": 34.09,
+      "avg_net_tco_3yr_idr": 7370860.02,
+      "avg_tco_score": 57.97,
+      "total_co2_avoided_kg": 1245.44
+    },
+    {
+      "province": "DKI Jakarta",
+      "total_sessions": 1702,
+      "avg_pred_energy_kwh": 2.11,
+      "avg_pred_savings_idr_day": 14606.54,
+      "avg_bep_months": 29.84,
+      "avg_net_tco_3yr_idr": 7198328.84,
+      "avg_tco_score": 57.82,
+      "total_co2_avoided_kg": 5774.35
+    },
+    {
+      "province": "Gorontalo",
+      "total_sessions": 53,
+      "avg_pred_energy_kwh": 1.84,
+      "avg_pred_savings_idr_day": 15767.81,
+      "avg_bep_months": 24.12,
+      "avg_net_tco_3yr_idr": 8866314.57,
+      "avg_tco_score": 63.25,
+      "total_co2_avoided_kg": 200.45
+    },
+    {
+      "province": "Jambi",
+      "total_sessions": 58,
+      "avg_pred_energy_kwh": 2.06,
+      "avg_pred_savings_idr_day": 13282.31,
+      "avg_bep_months": 27.53,
+      "avg_net_tco_3yr_idr": 6311943.59,
+      "avg_tco_score": 56.32,
+      "total_co2_avoided_kg": 177.98
+    },
+    {
+      "province": "Jawa Barat",
+      "total_sessions": 1652,
+      "avg_pred_energy_kwh": 2.12,
+      "avg_pred_savings_idr_day": 14108.69,
+      "avg_bep_months": 30.69,
+      "avg_net_tco_3yr_idr": 6241723.38,
+      "avg_tco_score": 55.19,
+      "total_co2_avoided_kg": 5385.12
+    },
+    {
+      "province": "Jawa Tengah",
+      "total_sessions": 976,
+      "avg_pred_energy_kwh": 2.05,
+      "avg_pred_savings_idr_day": 14107.23,
+      "avg_bep_months": 30.4,
+      "avg_net_tco_3yr_idr": 6587343.01,
+      "avg_tco_score": 56.81,
+      "total_co2_avoided_kg": 3184.61
+    },
+    {
+      "province": "Jawa Timur",
+      "total_sessions": 1062,
+      "avg_pred_energy_kwh": 2.08,
+      "avg_pred_savings_idr_day": 14400.59,
+      "avg_bep_months": 29.21,
+      "avg_net_tco_3yr_idr": 6463530.78,
+      "avg_tco_score": 55.68,
+      "total_co2_avoided_kg": 3546.77
+    },
+    {
+      "province": "Kalimantan Barat",
+      "total_sessions": 44,
+      "avg_pred_energy_kwh": 2.09,
+      "avg_pred_savings_idr_day": 13959.77,
+      "avg_bep_months": 29.95,
+      "avg_net_tco_3yr_idr": 6801238.36,
+      "avg_tco_score": 57.87,
+      "total_co2_avoided_kg": 143.81
+    },
+    {
+      "province": "Kalimantan Selatan",
+      "total_sessions": 50,
+      "avg_pred_energy_kwh": 2.4,
+      "avg_pred_savings_idr_day": 13565.46,
+      "avg_bep_months": 27.87,
+      "avg_net_tco_3yr_idr": 5878978.72,
+      "avg_tco_score": 54.98,
+      "total_co2_avoided_kg": 151.34
+    },
+    {
+      "province": "Kalimantan Tengah",
+      "total_sessions": 48,
+      "avg_pred_energy_kwh": 2.09,
+      "avg_pred_savings_idr_day": 12789.25,
+      "avg_bep_months": 32.71,
+      "avg_net_tco_3yr_idr": 5486564.83,
+      "avg_tco_score": 53.3,
+      "total_co2_avoided_kg": 141.93
+    },
+    {
+      "province": "Kalimantan Timur",
+      "total_sessions": 181,
+      "avg_pred_energy_kwh": 2.08,
+      "avg_pred_savings_idr_day": 14159.46,
+      "avg_bep_months": 26.48,
+      "avg_net_tco_3yr_idr": 7122847.29,
+      "avg_tco_score": 58.04,
+      "total_co2_avoided_kg": 594.54
+    },
+    {
+      "province": "Kalimantan Utara",
+      "total_sessions": 52,
+      "avg_pred_energy_kwh": 2.0,
+      "avg_pred_savings_idr_day": 14032.27,
+      "avg_bep_months": 25.97,
+      "avg_net_tco_3yr_idr": 7237063.54,
+      "avg_tco_score": 57.29,
+      "total_co2_avoided_kg": 173.36
+    },
+    {
+      "province": "Kepulauan Riau",
+      "total_sessions": 58,
+      "avg_pred_energy_kwh": 1.98,
+      "avg_pred_savings_idr_day": 14281.79,
+      "avg_bep_months": 30.78,
+      "avg_net_tco_3yr_idr": 7297878.07,
+      "avg_tco_score": 59.51,
+      "total_co2_avoided_kg": 192.78
+    },
+    {
+      "province": "Lampung",
+      "total_sessions": 188,
+      "avg_pred_energy_kwh": 2.19,
+      "avg_pred_savings_idr_day": 14084.83,
+      "avg_bep_months": 33.78,
+      "avg_net_tco_3yr_idr": 6468764.98,
+      "avg_tco_score": 56.69,
+      "total_co2_avoided_kg": 613.94
+    },
+    {
+      "province": "Maluku",
+      "total_sessions": 51,
+      "avg_pred_energy_kwh": 1.88,
+      "avg_pred_savings_idr_day": 13453.35,
+      "avg_bep_months": 45.65,
+      "avg_net_tco_3yr_idr": 6121837.18,
+      "avg_tco_score": 57.1,
+      "total_co2_avoided_kg": 162.14
+    },
+    {
+      "province": "Maluku Utara",
+      "total_sessions": 64,
+      "avg_pred_energy_kwh": 2.04,
+      "avg_pred_savings_idr_day": 13146.55,
+      "avg_bep_months": 28.93,
+      "avg_net_tco_3yr_idr": 6515637.62,
+      "avg_tco_score": 57.3,
+      "total_co2_avoided_kg": 196.31
+    },
+    {
+      "province": "Nusa Tenggara Barat",
+      "total_sessions": 47,
+      "avg_pred_energy_kwh": 2.13,
+      "avg_pred_savings_idr_day": 13706.85,
+      "avg_bep_months": 66.35,
+      "avg_net_tco_3yr_idr": 5998071.15,
+      "avg_tco_score": 52.47,
+      "total_co2_avoided_kg": 145.11
+    },
+    {
+      "province": "Nusa Tenggara Timur",
+      "total_sessions": 63,
+      "avg_pred_energy_kwh": 2.22,
+      "avg_pred_savings_idr_day": 12748.13,
+      "avg_bep_months": 32.66,
+      "avg_net_tco_3yr_idr": 4912041.27,
+      "avg_tco_score": 52.74,
+      "total_co2_avoided_kg": 184.5
+    },
+    {
+      "province": "Papua",
+      "total_sessions": 50,
+      "avg_pred_energy_kwh": 2.07,
+      "avg_pred_savings_idr_day": 14443.88,
+      "avg_bep_months": 27.41,
+      "avg_net_tco_3yr_idr": 7015267.2,
+      "avg_tco_score": 59.97,
+      "total_co2_avoided_kg": 167.66
+    },
+    {
+      "province": "Papua Barat",
+      "total_sessions": 62,
+      "avg_pred_energy_kwh": 2.02,
+      "avg_pred_savings_idr_day": 14175.61,
+      "avg_bep_months": 28.04,
+      "avg_net_tco_3yr_idr": 5885975.48,
+      "avg_tco_score": 54.47,
+      "total_co2_avoided_kg": 201.38
+    },
+    {
+      "province": "Papua Barat Daya",
+      "total_sessions": 59,
+      "avg_pred_energy_kwh": 2.23,
+      "avg_pred_savings_idr_day": 14598.41,
+      "avg_bep_months": 25.23,
+      "avg_net_tco_3yr_idr": 7044012.2,
+      "avg_tco_score": 58.6,
+      "total_co2_avoided_kg": 198.77
+    },
+    {
+      "province": "Papua Pegunungan",
+      "total_sessions": 46,
+      "avg_pred_energy_kwh": 1.91,
+      "avg_pred_savings_idr_day": 13120.43,
+      "avg_bep_months": 28.43,
+      "avg_net_tco_3yr_idr": 5645262.43,
+      "avg_tco_score": 52.1,
+      "total_co2_avoided_kg": 140.32
+    },
+    {
+      "province": "Papua Selatan",
+      "total_sessions": 71,
+      "avg_pred_energy_kwh": 1.97,
+      "avg_pred_savings_idr_day": 14482.99,
+      "avg_bep_months": 24.97,
+      "avg_net_tco_3yr_idr": 7420332.51,
+      "avg_tco_score": 61.08,
+      "total_co2_avoided_kg": 240.11
+    },
+    {
+      "province": "Papua Tengah",
+      "total_sessions": 55,
+      "avg_pred_energy_kwh": 1.97,
+      "avg_pred_savings_idr_day": 15916.07,
+      "avg_bep_months": 30.05,
+      "avg_net_tco_3yr_idr": 8414647.27,
+      "avg_tco_score": 62.4,
+      "total_co2_avoided_kg": 205.91
+    },
+    {
+      "province": "Riau",
+      "total_sessions": 182,
+      "avg_pred_energy_kwh": 2.06,
+      "avg_pred_savings_idr_day": 14643.84,
+      "avg_bep_months": 24.79,
+      "avg_net_tco_3yr_idr": 7538692.22,
+      "avg_tco_score": 59.83,
+      "total_co2_avoided_kg": 625.03
+    },
+    {
+      "province": "Sulawesi Barat",
+      "total_sessions": 41,
+      "avg_pred_energy_kwh": 2.15,
+      "avg_pred_savings_idr_day": 12739.8,
+      "avg_bep_months": 28.75,
+      "avg_net_tco_3yr_idr": 5481394.73,
+      "avg_tco_score": 52.83,
+      "total_co2_avoided_kg": 122.9
+    },
+    {
+      "province": "Sulawesi Selatan",
+      "total_sessions": 372,
+      "avg_pred_energy_kwh": 2.01,
+      "avg_pred_savings_idr_day": 14370.98,
+      "avg_bep_months": 28.77,
+      "avg_net_tco_3yr_idr": 7496841.96,
+      "avg_tco_score": 59.13,
+      "total_co2_avoided_kg": 1249.47
+    },
+    {
+      "province": "Sulawesi Tengah",
+      "total_sessions": 53,
+      "avg_pred_energy_kwh": 2.01,
+      "avg_pred_savings_idr_day": 14935.75,
+      "avg_bep_months": 20.34,
+      "avg_net_tco_3yr_idr": 8235779.62,
+      "avg_tco_score": 60.18,
+      "total_co2_avoided_kg": 187.37
+    },
+    {
+      "province": "Sulawesi Tenggara",
+      "total_sessions": 61,
+      "avg_pred_energy_kwh": 1.89,
+      "avg_pred_savings_idr_day": 14957.18,
+      "avg_bep_months": 26.25,
+      "avg_net_tco_3yr_idr": 7360231.21,
+      "avg_tco_score": 56.44,
+      "total_co2_avoided_kg": 212.5
+    },
+    {
+      "province": "Sulawesi Utara",
+      "total_sessions": 45,
+      "avg_pred_energy_kwh": 2.1,
+      "avg_pred_savings_idr_day": 14363.76,
+      "avg_bep_months": 29.07,
+      "avg_net_tco_3yr_idr": 6258620.8,
+      "avg_tco_score": 55.94,
+      "total_co2_avoided_kg": 149.97
+    },
+    {
+      "province": "Sumatera Barat",
+      "total_sessions": 56,
+      "avg_pred_energy_kwh": 2.2,
+      "avg_pred_savings_idr_day": 12548.68,
+      "avg_bep_months": 173.69,
+      "avg_net_tco_3yr_idr": 4164175.57,
+      "avg_tco_score": 51.95,
+      "total_co2_avoided_kg": 160.73
+    },
+    {
+      "province": "Sumatera Selatan",
+      "total_sessions": 162,
+      "avg_pred_energy_kwh": 2.15,
+      "avg_pred_savings_idr_day": 13129.77,
+      "avg_bep_months": 27.41,
+      "avg_net_tco_3yr_idr": 6261762.72,
+      "avg_tco_score": 55.28,
+      "total_co2_avoided_kg": 493.86
+    },
+    {
+      "province": "Sumatera Utara",
+      "total_sessions": 386,
+      "avg_pred_energy_kwh": 2.08,
+      "avg_pred_savings_idr_day": 14406.92,
+      "avg_bep_months": 29.98,
+      "avg_net_tco_3yr_idr": 6630003.98,
+      "avg_tco_score": 57.05,
+      "total_co2_avoided_kg": 1285.43
+    }
+  ],
+  "monte_carlo_sensitivity": [
+    {
+      "Segmen Pengguna": "Driver Ojek Online Komersial",
+      "BEP Baseline (Bulan)": 9.8,
+      "BEP Simulasi Mean (Bulan)": 7.8,
+      "BEP Optimis P5 (Bulan)": 7.1,
+      "BEP Konservatif P95 (Bulan)": 8.5
+    },
+    {
+      "Segmen Pengguna": "Kurir Logistik Last-Mile",
+      "BEP Baseline (Bulan)": 13.4,
+      "BEP Simulasi Mean (Bulan)": 10.4,
+      "BEP Optimis P5 (Bulan)": 9.5,
+      "BEP Konservatif P95 (Bulan)": 11.4
+    },
+    {
+      "Segmen Pengguna": "Pelajar / Mahasiswa",
+      "BEP Baseline (Bulan)": 36.2,
+      "BEP Simulasi Mean (Bulan)": 27.7,
+      "BEP Optimis P5 (Bulan)": 24.9,
+      "BEP Konservatif P95 (Bulan)": 30.9
+    },
+    {
+      "Segmen Pengguna": "Komuter Harian Pekerja",
+      "BEP Baseline (Bulan)": 38.2,
+      "BEP Simulasi Mean (Bulan)": 30.3,
+      "BEP Optimis P5 (Bulan)": 27.6,
+      "BEP Konservatif P95 (Bulan)": 33.2
+    }
+  ]
+}
