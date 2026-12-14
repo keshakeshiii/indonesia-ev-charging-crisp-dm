@@ -1,9 +1,11 @@
-Desain UI (Google Stitch) & Aplikasi Dashboard (Google AI Studio)
-- Desain UI/UX: Dibuat menggunakan Google Stitch dengan tata letak 2 tab (Peramalan Energi & Profil Operasional serta Simulasi Dynamic TCO & Analisis BEP).
-- Aplikasi Web Interaktif: Dibangun dan dipublikasikan menggunakan Google AI Studio yang terhubung dengan output CSV/JSON dari Google Drive.
-Tujuan Deployment
+# Desain UI (Google Stitch) & Dashboard (Google Sites)
 
-Menyajikan hasil pengolahan data melalui dashboard interaktif untuk mendukung pengambilan keputusan operasional serta evaluasi kelayakan ekonomi armada sepeda motor listrik di Indonesia.
-Tab Dashboard	Fungsi dan Tujuan
-Peramalan Energi & Profil Operasional	Menampilkan profil konsumsi energi, durasi, biaya, karakteristik pengisian, dan prioritas wilayah.
-Simulasi Dynamic TCO & Analisis BEP	Menyajikan rancangan simulasi biaya kepemilikan selama 36 bulan, penghematan biaya operasional, dan titik impas investasi.
+- **Desain UI/UX:** dirancang dengan Google Stitch.
+- **Publikasi:** [Google Sites](https://sites.google.com/view/indonesia-ev-two-wheeler-fleet/full-page-embed)
+- **Sumber data:** luaran CSV/JSON dari Google Colab (tersimpan di Google Drive).
+
+| Tab | Fungsi |
+| :--- | :--- |
+| 1. Peramalan Energi & Profil Operasional | Validasi prediksi, faktor berpengaruh, perbandingan energi dan biaya, serta evaluasi model. |
+| 2. Optimasi Dynamic TCO & Analisis BEP | Arus kas kumulatif 36 bulan, BEP per kelas kota, dan matriks kelayakan per provinsi. |
+| 3. Peta Persebaran Geospasial | Peta 38 provinsi, komposisi infrastruktur, dan biaya tunggu per kelas kota. |
