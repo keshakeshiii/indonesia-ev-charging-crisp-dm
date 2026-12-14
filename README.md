@@ -1,6 +1,6 @@
 # ⚡ Peramalan Permintaan Energi dan Arbitrase Penghematan Biaya Operasional Menggunakan *CatBoost Regressor* dan *Gradient Boosting Machine* untuk Optimasi *Total Cost of Ownership* (TCO) Armada Sepeda Motor Listrik di Indonesia
 
-[Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb)
+[Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb) · [Dashboard Interaktif](https://sites.google.com/view/indonesia-ev-two-wheeler-fleet/full-page-embed)
 
 **Sumber Data Primer:** Dataset publik Kaggle [**Indonesia EV Motor Listrik & SPKLU 2026**](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) (*10k EV 2-Wheeler Sessions & SPKLU Battery Swap Telemetry Indonesia 2026* - 10.000 baris, 38 provinsi).
 
