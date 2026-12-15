@@ -1,4 +1,4 @@
-# ⚡ Peramalan Permintaan Energi dan Arbitrase Penghematan Biaya Operasional Menggunakan *CatBoost Regressor* dan *Gradient Boosting Machine* untuk Optimasi *Total Cost of Ownership* (TCO) Armada Sepeda Motor Listrik di Indonesia
+# Peramalan Permintaan Energi dan Arbitrase Penghematan Biaya Operasional Menggunakan *CatBoost Regressor* dan *Gradient Boosting Machine* untuk Optimasi *Total Cost of Ownership* (TCO) Armada Sepeda Motor Listrik di Indonesia
 
 [Notebook analisis](Analisis_CRISP_DM_Motor_Listrik.ipynb) · [GitHub Project](https://github.com/users/keshakeshiii/projects/1) · [Buka di Colab](https://colab.research.google.com/github/keshakeshiii/indonesia-ev-charging-crisp-dm/blob/main/Analisis_CRISP_DM_Motor_Listrik.ipynb) · [Dashboard Interaktif](https://sites.google.com/view/indonesia-ev-two-wheeler-fleet/full-page-embed)
 
