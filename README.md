@@ -4,9 +4,7 @@
 
 **Sumber Data Primer:** Dataset publik Kaggle [**Indonesia EV Motor Listrik & SPKLU 2026**](https://www.kaggle.com/datasets/luthfimuthathohirin/indonesia-ev-motor-listrik-spklu-telemetry-2026) (*10k EV 2-Wheeler Sessions & SPKLU Battery Swap Telemetry Indonesia 2026* - 10.000 baris, 38 provinsi).
 
-**Integrasi File Google Drive:** File Excel dataset disimpan di `/content/drive/MyDrive/Colab Notebooks/Data Kaggle/indonesia_ev_motor_listrik_spklu.xlsx` dan dibaca langsung di Google Colab menggunakan `pd.read_excel()`.
-
-**Jadwal Pengerjaan Tim:** **12 – 15 Desember 2026 (WIB)**. Seluruh progres dicatat pada kartu *Issue* (`EV-01` s.d. `EV-08`) di papan [GitHub Project](https://github.com/users/keshakeshiii/projects/1).
+(https://github.com/users/keshakeshiii/projects/1).
 
 ---
 
